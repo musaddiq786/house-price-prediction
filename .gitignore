@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.DS_Store
+
+# Local copies of datasets are not committed (see data/README.md).
+data/*
+!data/README.md

@@ -1,0 +1,154 @@
+{
+  "model": "Linear Regression (scikit-learn Pipeline)",
+  "trained_on": "2026-12-04",
+  "dataset": {
+    "name": "California Housing (scikit-learn)",
+    "source": "1990 US Census, one row per census block group. Pace and Barry (1997). Loaded with sklearn.datasets.fetch_california_housing.",
+    "scale": 100000,
+    "currency": "$",
+    "value_label": "House price (USD)",
+    "unit_text": "$100,000"
+  },
+  "target": "MedHouseVal",
+  "random_state": 42,
+  "rows": {
+    "raw": 20640,
+    "after_cleaning": 20640,
+    "train": 16512,
+    "test": 4128
+  },
+  "numeric_features": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude"
+  ],
+  "categorical_features": [],
+  "feature_info": {
+    "MedInc": {
+      "type": "numeric",
+      "min": 0.4999,
+      "max": 15.0001,
+      "p005": 0.923477,
+      "p995": 12.3783465,
+      "median": 3.5458
+    },
+    "HouseAge": {
+      "type": "numeric",
+      "min": 1.0,
+      "max": 52.0,
+      "p005": 3.0,
+      "p995": 52.0,
+      "median": 29.0
+    },
+    "AveRooms": {
+      "type": "numeric",
+      "min": 0.8888888888888888,
+      "max": 141.9090909090909,
+      "p005": 2.313461915658712,
+      "p995": 15.378882433356049,
+      "median": 5.235873651414888
+    },
+    "AveBedrms": {
+      "type": "numeric",
+      "min": 0.3333333333333333,
+      "max": 25.636363636363637,
+      "p005": 0.8300764895330113,
+      "p995": 3.1230897188938544,
+      "median": 1.049285568483364
+    },
+    "Population": {
+      "type": "numeric",
+      "min": 3.0,
+      "max": 35682.0,
+      "p005": 49.0,
+      "p995": 7191.124999999993,
+      "median": 1167.0
+    },
+    "AveOccup": {
+      "type": "numeric",
+      "min": 0.6923076923076923,
+      "max": 1243.3333333333333,
+      "p005": 1.4482393401516118,
+      "p995": 6.092449565284287,
+      "median": 2.8172397135276888
+    },
+    "Latitude": {
+      "type": "numeric",
+      "min": 32.55,
+      "max": 41.95,
+      "p005": 32.62555,
+      "p995": 40.90445,
+      "median": 34.26
+    },
+    "Longitude": {
+      "type": "numeric",
+      "min": -124.35,
+      "max": -114.31,
+      "p005": -124.08,
+      "p995": -115.57,
+      "median": -118.51
+    }
+  },
+  "metrics": {
+    "test": {
+      "r2": 0.5757877060324508,
+      "mae": 0.5332001304956564,
+      "mse": 0.5558915986952444,
+      "rmse": 0.7455813830127764
+    },
+    "train": {
+      "r2": 0.6125511913966952,
+      "mae": 0.5286283596581934,
+      "mse": 0.5179331255246699,
+      "rmse": 0.7196757085831575
+    }
+  },
+  "coefficients": [
+    {
+      "Feature": "Latitude",
+      "Coefficient": -0.8969288766386642
+    },
+    {
+      "Feature": "Longitude",
+      "Coefficient": -0.8698417752417174
+    },
+    {
+      "Feature": "MedInc",
+      "Coefficient": 0.8543830309268553
+    },
+    {
+      "Feature": "AveBedrms",
+      "Coefficient": 0.3392594905944855
+    },
+    {
+      "Feature": "AveRooms",
+      "Coefficient": -0.2944101344733009
+    },
+    {
+      "Feature": "HouseAge",
+      "Coefficient": 0.12254623807840759
+    },
+    {
+      "Feature": "AveOccup",
+      "Coefficient": -0.04082910308508731
+    },
+    {
+      "Feature": "Population",
+      "Coefficient": -0.0023077231458301078
+    }
+  ],
+  "cleaning": {
+    "rows_loaded": 20640,
+    "columns_converted_to_numeric": {},
+    "dropped_missing_target": 0,
+    "dropped_nonpositive_target": 0,
+    "duplicates_removed": 0,
+    "missing_feature_values": {},
+    "rows_after_cleaning": 20640
+  }
+}
